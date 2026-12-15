@@ -50,13 +50,22 @@ Default gestures:
 
 Add, redraw, reorder and delete gestures in the plugin settings.
 
-## Limitations
+## Compatibility
 
-- Right-drag does not work in tabs moved to a separate window. It does work in split panes.
-- Android has not been tested.
-- macOS and Linux have not been tested on real hardware.
+Requires Obsidian 1.5.0 or later.
+
+| Platform | Status |
+|---|---|
+| Windows | Tested (split panes, Canvas) |
+| iPhone, iPad | Tested |
+| macOS, Linux | Not tested on real hardware |
+| Android | Not tested |
 
 **Help wanted:** I don't have macOS, Linux or Android devices to test on. If you use one, please let me know in [Issues](https://github.com/shali-note/gesture-pad/issues) whether drawing a gesture and opening the context menu work, along with your OS and Obsidian version. Reports that it works are just as helpful.
+
+## Limitations
+
+- Right-drag is for desktop. On iPhone, iPad and Android it is not available, even with an external mouse. Use the pad instead.
 
 ## Notes on undocumented APIs
 

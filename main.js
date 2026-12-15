@@ -208,12 +208,25 @@ module.exports = class GesturePadPlugin extends Plugin {
   }
 
   registerRightDrag() {
-    this.registerDomEvent(document, "mousedown", (e) => this.onMouseDown(e), true);
-    this.registerDomEvent(document, "mousemove", (e) => this.onMouseMove(e), true);
-    this.registerDomEvent(document, "mouseup", (e) => this.onMouseUp(e), true);
-    this.registerDomEvent(document, "contextmenu", (e) => this.onContextMenu(e), true);
-    this.registerDomEvent(document, "keydown", () => (this.suppressMenu = false), true);
-    this.registerDomEvent(window, "blur", () => this.endDrag());
+    // 別ウィンドウに切り離したタブでも使えるよう、ウィンドウごとに監視を付ける
+    this.attachedWindows = new Set();
+    const { workspace } = this.app;
+    this.registerEvent(workspace.on("window-open", (_split, win) => this.attachWindow(win)));
+    this.attachWindow(window);
+    // すでに開いている別ウィンドウ
+    workspace.iterateAllLeaves((leaf) => this.attachWindow(leaf.view?.containerEl?.ownerDocument?.defaultView));
+  }
+
+  attachWindow(win) {
+    if (!win || this.attachedWindows.has(win)) return;
+    this.attachedWindows.add(win);
+    const doc = win.document;
+    this.registerDomEvent(doc, "mousedown", (e) => this.onMouseDown(e), true);
+    this.registerDomEvent(doc, "mousemove", (e) => this.onMouseMove(e), true);
+    this.registerDomEvent(doc, "mouseup", (e) => this.onMouseUp(e), true);
+    this.registerDomEvent(doc, "contextmenu", (e) => this.onContextMenu(e), true);
+    this.registerDomEvent(doc, "keydown", () => (this.suppressMenu = false), true);
+    this.registerDomEvent(win, "blur", () => this.endDrag());
   }
 
   onunload() {
@@ -356,7 +369,7 @@ module.exports = class GesturePadPlugin extends Plugin {
 
     const strokes = drag.tracker.add(e.clientX, e.clientY);
     if (!strokes) return;
-    drag.hint ??= document.body.createDiv({ cls: "gesture-pad-hint" });
+    drag.hint ??= drag.target.ownerDocument.body.createDiv({ cls: "gesture-pad-hint" });
     this.showCandidates(drag.hint, strokes);
   }
 
@@ -382,11 +395,14 @@ module.exports = class GesturePadPlugin extends Plugin {
   // 画面を分けているときは、描き始めたカラムにコマンドが効くようにする。
   // サイドバーの上で描いた場合は、今の選択のまま
   activateLeafAt(target) {
+    const { workspace } = this.app;
     let found = null;
-    this.app.workspace.iterateRootLeaves((leaf) => {
+    workspace.iterateAllLeaves((leaf) => {
+      const root = leaf.getRoot();
+      if (root === workspace.leftSplit || root === workspace.rightSplit) return;
       if (leaf.view.containerEl.contains(target)) found = leaf;
     });
-    if (found) this.app.workspace.setActiveLeaf(found, { focus: true });
+    if (found) workspace.setActiveLeaf(found, { focus: true });
   }
 
   onContextMenu(e) {
@@ -449,7 +465,9 @@ class PadModal extends Modal {
 
     const list = this.contentEl.createDiv({ cls: "gesture-pad-list" });
     for (const g of this.plugin.data.gestures) {
-      list.createDiv({ text: `${arrows(g.strokes)}　${this.plugin.commandName(g.command)}` });
+      const row = list.createDiv();
+      row.createSpan({ cls: "gesture-pad-arrows", text: arrows(g.strokes) });
+      row.createSpan({ text: this.plugin.commandName(g.command) });
     }
   }
 

@@ -45,6 +45,12 @@
   font-size: var(--font-ui-small);
 }
 
+.gesture-pad-arrows {
+  display: inline-block;
+  min-width: 3.5em;
+  margin-right: var(--size-4-2);
+}
+
 .gesture-pad-message {
   min-height: 1.5em;
   margin: var(--size-4-2) 0;
