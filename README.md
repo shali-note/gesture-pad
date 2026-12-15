@@ -2,7 +2,7 @@
 
 Run any Obsidian command with a gesture: hold the right button and draw on desktop, or draw on a pop-up pad on mobile.
 
-[日本語](#日本語)
+[日本語](README.ja.md)
 
 ## Features
 
@@ -67,18 +67,3 @@ Copy `main.js`, `manifest.json` and `styles.css` into `<your vault>/.obsidian/pl
 ## License
 
 [MIT](LICENSE)
-
----
-
-## 日本語
-
-ジェスチャで Obsidian の好きなコマンドを実行するプラグインです。PC では右ボタンを押したまま描き、モバイルでは表示されるパッドに描きます。
-
-- 上下左右を組み合わせた自由なジェスチャ(`→←→`、`↑→` など)に、コマンドを割り当てられます
-- 描いている途中に、一致するコマンドと続きの候補が出ます
-- iPhone・iPad は、設定をオンにすると、下に引っ張る操作でパッドが開きます
-- Mac・Linux は、設定の「右ドラッグ」をオンにします。その間、右クリックのメニューは右ダブルクリックで開きます
-
-未確認:macOS、Linux、Android。タブを切り離して開いた別ウィンドウでは、右ドラッグは使えません(画面を分割した場合は使えます)。
-
-macOS・Linux・Android は、手元にテストできる環境がありません。お使いの方は、ジェスチャとメニューが動くかを、OS と Obsidian のバージョンを添えて [Issues](https://github.com/shali-note/gesture-pad/issues) で教えてもらえると助かります。「動いた」という報告も歓迎です。
