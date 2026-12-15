@@ -58,7 +58,7 @@ Obsidian 1.5.0 以上が必要です。
 
 | 環境 | 状況 |
 |---|---|
-| Windows | 確認済み(画面の分割、Canvas) |
+| Windows | 確認済み(画面の分割、別ウィンドウ、Canvas) |
 | iPhone、iPad | 確認済み |
 | macOS、Linux | 実機では未確認 |
 | Android | 未確認 |

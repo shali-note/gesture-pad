@@ -56,7 +56,7 @@ Requires Obsidian 1.5.0 or later.
 
 | Platform | Status |
 |---|---|
-| Windows | Tested (split panes, Canvas) |
+| Windows | Tested (split panes, pop-out windows, Canvas) |
 | iPhone, iPad | Tested |
 | macOS, Linux | Not tested on real hardware |
 | Android | Not tested |
