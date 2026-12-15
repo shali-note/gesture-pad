@@ -38,6 +38,8 @@ Add, redraw, reorder and delete gestures in the plugin settings.
 - Android has not been tested.
 - macOS and Linux have not been tested on real hardware.
 
+**Help wanted:** I don't have macOS, Linux or Android devices to test on. If you use one, please let me know in [Issues](https://github.com/shali-note/gesture-pad/issues) whether drawing a gesture and opening the context menu work, along with your OS and Obsidian version. Reports that it works are just as helpful.
+
 ## Notes on undocumented APIs
 
 The **Pull down to open the pad** switch changes Obsidian's `mobilePullAction` setting through `vault.getConfig` / `vault.setConfig`, and commands are listed and run through `app.commands`. These are not part of the public API and may change in a future version. Turning the switch off or disabling the plugin restores your previous pull-down action.
@@ -64,3 +66,5 @@ Copy `main.js`, `manifest.json` and `styles.css` into `<your vault>/.obsidian/pl
 - Mac・Linux は、設定の「右ドラッグ」をオンにします。その間、右クリックのメニューは右ダブルクリックで開きます
 
 未確認:macOS、Linux、Android。タブを切り離して開いた別ウィンドウでは、右ドラッグは使えません(画面を分割した場合は使えます)。
+
+macOS・Linux・Android は、手元にテストできる環境がありません。お使いの方は、ジェスチャとメニューが動くかを、OS と Obsidian のバージョンを添えて [Issues](https://github.com/shali-note/gesture-pad/issues) で教えてもらえると助かります。「動いた」という報告も歓迎です。
