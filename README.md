@@ -17,13 +17,17 @@ Right-drag on desktop. The candidates update while you draw, and the current mat
 
 ![Drawing gestures with the right button on desktop](images/gesture-pc.gif)
 
-The pad on iPad. The same pad opens on iPhone.
+The pad on iPad (left) and iPhone (right).
 
-<img src="images/pad-ipad.gif" alt="Drawing gestures on the pad on iPad" width="360">
+<img src="images/pad-ipad.gif" alt="Drawing gestures on the pad on iPad" width="300"> <img src="images/pad-iphone.gif" alt="Drawing gestures on the pad on iPhone" width="200">
 
-Settings on desktop and on iPad. On iPad and iPhone (Android is untested), turn on **Pull down to open the pad** at the top, and sliding the screen down opens the pad.
+Settings on desktop:
 
-<img src="images/settings-pc.png" alt="Settings on desktop" width="420"> <img src="images/settings-ipad.jpg" alt="Settings on iPad" width="330">
+<img src="images/settings-pc.png" alt="Settings on desktop" width="420">
+
+On iPad and iPhone (Android is untested), turn on the switch outlined in red, **Pull down to open the pad**. Once it is on, pulling the screen down opens the pad.
+
+<img src="images/switch-ipad.png" alt="The pull-down switch in the settings on iPad" width="460"> <img src="images/switch-iphone.png" alt="The pull-down switch in the settings on iPhone" width="260">
 
 ## Usage
 

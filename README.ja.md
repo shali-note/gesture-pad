@@ -19,13 +19,17 @@ PC の右ドラッグです。描いている間に、候補の一覧が更新�
 
 ![PC で右ボタンを押したままジェスチャを描いている様子](images/gesture-pc.gif)
 
-iPad のパッドです。iPhone でも同じパッドが開きます。
+iPad(左)と iPhone(右)のパッドです。
 
-<img src="images/pad-ipad.gif" alt="iPad のパッドにジェスチャを描いている様子" width="360">
+<img src="images/pad-ipad.gif" alt="iPad のパッドにジェスチャを描いている様子" width="300"> <img src="images/pad-iphone.gif" alt="iPhone のパッドにジェスチャを描いている様子" width="200">
 
-PC と iPad の設定画面です。iPad・iPhone(Android は未確認)では、一番上の「下に引っ張ってパッドを開く」をオンにすると、画面を下にスライドしたときにパッドが開きます。
+PC の設定画面です。
 
-<img src="images/settings-pc.png" alt="PC の設定画面" width="420"> <img src="images/settings-ipad.jpg" alt="iPad の設定画面" width="330">
+<img src="images/settings-pc.png" alt="PC の設定画面" width="420">
+
+iPad・iPhone(Android は未確認)では、赤枠のスイッチ「下に引っ張ってパッドを開く」をオンにします。オンにすると、画面を下に引っ張ったときにパッドが開きます。
+
+<img src="images/switch-ipad.png" alt="iPad の設定画面のスイッチ" width="460"> <img src="images/switch-iphone.png" alt="iPhone の設定画面のスイッチ" width="260">
 
 ## 使い方
 
