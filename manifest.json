@@ -1,7 +1,7 @@
 {
   "id": "gesture-pad",
   "name": "Gesture Pad",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "1.5.0",
   "description": "Run commands with a right-drag on desktop, or with a swipe on a pop-up pad on mobile.",
   "author": "shali",

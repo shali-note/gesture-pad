@@ -1,4 +1,4 @@
-const { Plugin, Modal, FuzzySuggestModal, Notice, Platform, PluginSettingTab, Setting, getLanguage } = require("obsidian");
+const { Plugin, Modal, FuzzySuggestModal, Notice, Platform, PluginSettingTab, Setting, getLanguage, moment } = require("obsidian");
 
 // 下に引っ張ったときに実行するコマンドの設定名（Obsidian の非公開の仕組み）
 const PULL_KEY = "mobilePullAction";
@@ -113,8 +113,8 @@ const STRINGS = {
 };
 
 // Obsidian の表示言語。表にない言語は英語にする
-// getLanguage は Obsidian 1.8.7 以降。古い版は同じ値を localStorage から読む
-const LANGUAGE = getLanguage?.() ?? window.localStorage.getItem("language") ?? "en";
+// getLanguage は Obsidian 1.8.7 以降。古い版は moment の言語を使う（簡体字中国語は zh-cn）
+const LANGUAGE = (getLanguage?.() ?? moment?.locale() ?? "en").replace(/^zh-cn$/i, "zh");
 const TEXT = STRINGS[LANGUAGE] ?? STRINGS.en;
 
 const DEFAULT_GESTURES = [
