@@ -13,6 +13,8 @@
 
 ## スクリーンショット
 
+スクリーンショットと動画は、英語表示の環境で撮影したものです。日本語の環境では、画面の文言が日本語で表示されます。
+
 PC の右ドラッグです。描いている間に、候補の一覧が更新されます。
 
 ![PC で右ボタンを押したままジェスチャを描いている様子](images/gesture-pc.gif)
@@ -21,7 +23,7 @@ iPad のパッドです。iPhone でも同じパッドが開きます。
 
 <img src="images/pad-ipad.gif" alt="iPad のパッドにジェスチャを描いている様子" width="360">
 
-PC と iPad の設定画面です(英語表示)。
+PC と iPad の設定画面です。
 
 <img src="images/settings-pc.png" alt="PC の設定画面" width="420"> <img src="images/settings-ipad.jpg" alt="iPad の設定画面" width="330">
 
