@@ -34,7 +34,7 @@ Add, redraw, reorder and delete gestures in the plugin settings.
 
 ## Limitations
 
-- Right-drag works in the main window only, not in pop-out windows.
+- Right-drag does not work in tabs moved to a separate window. It does work in split panes.
 - Android has not been tested.
 - macOS and Linux have not been tested on real hardware.
 
@@ -63,4 +63,4 @@ Copy `main.js`, `manifest.json` and `styles.css` into `<your vault>/.obsidian/pl
 - iPhone・iPad は、設定をオンにすると、下に引っ張る操作でパッドが開きます
 - Mac・Linux は、設定の「右ドラッグ」をオンにします。その間、右クリックのメニューは右ダブルクリックで開きます
 
-未確認:macOS、Linux、Android。右ドラッグは、別ウィンドウでは使えません。
+未確認:macOS、Linux、Android。タブを切り離して開いた別ウィンドウでは、右ドラッグは使えません(画面を分割した場合は使えます)。
