@@ -344,7 +344,8 @@ module.exports = class GesturePadPlugin extends Plugin {
     this.endDrag();
     // パッドの中はパッド側で扱う
     if (e.button !== 2 || e.target.closest(".gesture-pad-modal") || !this.rightDragEnabled()) return;
-    this.drag = { tracker: new StrokeTracker(e.clientX, e.clientY), x: e.clientX, y: e.clientY, hint: null };
+    const tracker = new StrokeTracker(e.clientX, e.clientY);
+    this.drag = { tracker, target: e.target, x: e.clientX, y: e.clientY, hint: null };
   }
 
   onMouseMove(e) {
@@ -373,7 +374,19 @@ module.exports = class GesturePadPlugin extends Plugin {
     // Windows は mouseup のあとに contextmenu が来る
     this.suppressMenu = true;
     const gesture = this.find(strokes);
-    if (gesture) this.run(gesture);
+    if (!gesture) return;
+    this.activateLeafAt(drag.target);
+    this.run(gesture);
+  }
+
+  // 画面を分けているときは、描き始めたカラムにコマンドが効くようにする。
+  // サイドバーの上で描いた場合は、今の選択のまま
+  activateLeafAt(target) {
+    let found = null;
+    this.app.workspace.iterateRootLeaves((leaf) => {
+      if (leaf.view.containerEl.contains(target)) found = leaf;
+    });
+    if (found) this.app.workspace.setActiveLeaf(found, { focus: true });
   }
 
   onContextMenu(e) {
