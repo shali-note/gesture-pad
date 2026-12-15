@@ -21,7 +21,7 @@ The pad on iPad. The same pad opens on iPhone.
 
 <img src="images/pad-ipad.gif" alt="Drawing gestures on the pad on iPad" width="360">
 
-Settings on desktop and on iPad:
+Settings on desktop and on iPad. On iPad and iPhone (Android is untested), turn on **Pull down to open the pad** at the top, and sliding the screen down opens the pad.
 
 <img src="images/settings-pc.png" alt="Settings on desktop" width="420"> <img src="images/settings-ipad.jpg" alt="Settings on iPad" width="330">
 

@@ -23,7 +23,7 @@ iPad のパッドです。iPhone でも同じパッドが開きます。
 
 <img src="images/pad-ipad.gif" alt="iPad のパッドにジェスチャを描いている様子" width="360">
 
-PC と iPad の設定画面です。
+PC と iPad の設定画面です。iPad・iPhone(Android は未確認)では、一番上の「下に引っ張ってパッドを開く」をオンにすると、画面を下にスライドしたときにパッドが開きます。
 
 <img src="images/settings-pc.png" alt="PC の設定画面" width="420"> <img src="images/settings-ipad.jpg" alt="iPad の設定画面" width="330">
 
