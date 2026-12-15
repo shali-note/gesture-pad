@@ -11,6 +11,20 @@ Run any Obsidian command with a gesture: hold the right button and draw on deskt
 - A pad with a command palette shortcut at the top, which can replace the pull-down action on mobile.
 - English, Japanese and Simplified Chinese, following Obsidian's display language.
 
+## Screenshots
+
+Right-drag on desktop. The candidates update while you draw, and the current match is highlighted.
+
+![Drawing gestures with the right button on desktop](images/gesture-pc.gif)
+
+The pad on iPad. The same pad opens on iPhone.
+
+<img src="images/pad-ipad.gif" alt="Drawing gestures on the pad on iPad" width="360">
+
+Settings on desktop and on iPad:
+
+<img src="images/settings-pc.png" alt="Settings on desktop" width="420"> <img src="images/settings-ipad.jpg" alt="Settings on iPad" width="330">
+
 ## Usage
 
 | Device | How to draw | Setup |
